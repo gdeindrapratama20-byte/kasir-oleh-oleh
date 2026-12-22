@@ -1,0 +1,24 @@
+appId: id.rasanusantara.kasir_oleh_oleh
+---
+- launchApp:
+    clearState: true
+- assertVisible: "Kasir"
+- takeScreenshot: "kasir-awal"
+- tapOn:
+    id: "add-BP-001"
+- tapOn:
+    id: "add-DD-014"
+- assertVisible: "Pesanan · 2 barang"
+- tapOn:
+    id: "go-payment"
+- assertVisible: "Pembayaran"
+- assertVisible: "Rp 63.000"
+- tapOn:
+    id: "amount-received"
+- inputText: "70000"
+- takeScreenshot: "pembayaran"
+- tapOn:
+    id: "save-sale"
+- assertVisible: "Transaksi tersimpan"
+- takeScreenshot: "struk"
+

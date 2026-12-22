@@ -1,0 +1,6 @@
+[
+  {"id":"kasir","title":"Kasir","order":1},
+  {"id":"pembayaran","title":"Pembayaran","order":2},
+  {"id":"produk","title":"Produk","order":3},
+  {"id":"laporan","title":"Laporan","order":4}
+]

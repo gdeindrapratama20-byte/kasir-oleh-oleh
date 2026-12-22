@@ -1,0 +1,9 @@
+.builder/artifacts/
+.builder/logs/
+app/.env
+app/.dart_tool/
+app/build/
+app/android/local.properties
+app/.packages
+app/.flutter-plugins
+app/.flutter-plugins-dependencies

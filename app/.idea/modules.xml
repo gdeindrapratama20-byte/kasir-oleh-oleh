@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/kasir_oleh_oleh.iml" filepath="$PROJECT_DIR$/kasir_oleh_oleh.iml" />
+      <module fileurl="file://$PROJECT_DIR$/android/kasir_oleh_oleh_android.iml" filepath="$PROJECT_DIR$/android/kasir_oleh_oleh_android.iml" />
+    </modules>
+  </component>
+</project>
